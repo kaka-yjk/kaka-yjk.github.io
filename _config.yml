@@ -26,9 +26,6 @@ author:
   name             : "Jiakang Yu (余家康)"
   pronouns         : # example: "she/her"  
   bio              : "I am a final-year Master’s student at Jianghan University. I am also a long-term visiting student at SUSTech."
-  location         : "Shenzhen, China"
-  employer         : "Jianghan University"
-  employer_url     : "https://www.jhun.edu.cn/"
   uri              : # URL
   email            : "jiakangyu.ai@gmail.com"
 
@@ -41,7 +38,7 @@ author:
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/my-orcid?orcid=0009-0005-3183-2576"
-  semantic         : # URL
+  semantic         : "https://www.semanticscholar.org/author/Jiakang-Yu/2241105014"
   ssrn             : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : # URL
