@@ -15,6 +15,7 @@ Hello! I am a final-year Master's student at [Jianghan University](https://www.j
 
 <h1 id="news">🔥 News</h1>
 
+* 📄 [2026/12]: One **arXiv preprint** has been released. [[HarnessWorld]](https://arxiv.org/abs/2612.15249)
 * 🏅 [2026/10]: Awarded the **Graduate National Scholarship**.
 * 📄 [2026/07]: One **arXiv preprint** has been released. [[ChartSync]](https://arxiv.org/abs/2607.10301)
 * 🎉 [2026/04]: Two papers are accepted by **ICMR 2026 (CCF-B)**. [[CodeMNER]](https://doi.org/10.1145/3805622.3810770) [[TIHD]](https://doi.org/10.1145/3805622.3810673)
