@@ -50,6 +50,6 @@ Hello! I am a final-year Master's student at [Jianghan University](https://www.j
 <h1 id="awards">🏅 Honors and Awards</h1>
 
 * <span style="color: #d44848;">Graduate National Scholarship (Top 3%), 2026</span>
-* First-Class Academic Scholarship, 2024 & 2026
+* First-Class Academic Scholarship (Top 10%), 2024 & 2026
 * Hubei Provincial Second Prize, Blue Bridge Cup National College Students' Software and Information Technology Contest, 2023
 * Hubei Provincial Second Prize, National Undergraduate Engineering Training Integration Ability Competition, 2021
