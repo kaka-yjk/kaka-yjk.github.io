@@ -11,7 +11,9 @@ redirect_from:
 
 <h1 id="about">👋 About Me</h1>
 
-Hello! I am a final-year Master's student at [Jianghan University](https://www.jhun.edu.cn/). I am also a long-term visiting student at [Southern University of Science and Technology](https://www.sustech.edu.cn/), under the guidance of [Prof. Guanhua Chen](https://ghchen.me/) and [Prof. Yun Chen](https://yunc.me/). Previously, I interned at [HiThink Research](https://www.10jqka.com.cn/). My research interests include **LLM agents**, **multimodal understanding and generation**, and **natural language processing**. My current research focuses on recursive self-improvement.
+Hello! I am a final-year Master's student at [Jianghan University](https://www.jhun.edu.cn/) (JHUN) and a long-term visiting student at [Southern University of Science and Technology](https://www.sustech.edu.cn/) (SUSTech), under the guidance of [Prof. Guanhua Chen](https://ghchen.me/) and [Prof. Yun Chen](https://yunc.me/). Previously, I interned at [HiThink Research](https://www.10jqka.com.cn/).
+
+My research interests lie in **LLM agents**, **multimodal understanding and generation**, and **natural language processing**. I am currently focusing on **recursive self-improvement** and **automated algorithm discovery**.
 
 <h1 id="news">🔥 News</h1>
 
@@ -63,7 +65,7 @@ Hello! I am a final-year Master's student at [Jianghan University](https://www.j
 
 {% include academic-papers.html papers=site.publications %}
 
-<h1 id="preprints">📄 Preprints and working papers</h1>
+<h1 id="preprints">📄 Preprints and Working Papers</h1>
 
 {% include academic-papers.html papers=site.preprints %}
 

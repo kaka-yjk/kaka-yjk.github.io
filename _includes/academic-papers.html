@@ -4,5 +4,12 @@
   <h2>{% if paper.link %}<a href="{{ paper.link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h2>
   {% if paper.authors %}<p>{{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
   <p class="publication-venue">{{ paper.venue_label | replace: 'CCF B', 'CCF-B' | replace: 'CCF C', 'CCF-C' }}</p>
+  {% if paper.resources %}
+  <p>
+    {% for resource in paper.resources %}
+      <a href="{{ resource[1] }}">[{{ resource[0] }}]</a>{% unless forloop.last %} ｜ {% endunless %}
+    {% endfor %}
+  </p>
+  {% endif %}
 </article>
 {% endfor %}
