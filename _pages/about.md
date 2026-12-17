@@ -32,7 +32,7 @@ Hello! I am a final-year Master's student at [Jianghan University](https://www.j
 <h1 id="internship">💻 Internship</h1>
 
 <div class="internship-entry">
-  <img src="{{ '/images/hithink.webp' | relative_url }}" alt="同花顺" width="350" height="360">
+  <img src="{{ '/images/hithink.webp' | relative_url }}" alt="同花顺" width="48" height="49">
   <div>
     <p><strong>HiThink Research</strong>, Research Intern, 2025.10 - 2026.05</p>
     <p>Multimodal Document Image Editing &amp; Financial Factual Hallucination Detection &amp; GUI Agent</p>
