@@ -29,6 +29,16 @@ Hello! I am a final-year Master's student at [Jianghan University](https://www.j
 <p><strong class="education-degree">Bachelor</strong><br>
 <strong>Jianghan University</strong> | Electronic Information Engineering | 2020.09-2024.06</p>
 
+<h1 id="academic-visits">🔬 Academic Visits</h1>
+
+<div class="internship-entry">
+  <img src="{{ '/images/sustech.svg' | relative_url }}" alt="SUSTech" width="48" height="48">
+  <div>
+    <p><strong>Southern University of Science and Technology</strong>, Visiting Student, 2026.10 - Present</p>
+    <p>Recursive Self-Improvement of Agent Harnesses &amp; Automated Algorithm Discovery</p>
+  </div>
+</div>
+
 <h1 id="internship">💻 Internship</h1>
 
 <div class="internship-entry">

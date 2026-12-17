@@ -5,6 +5,9 @@ main:
   - title: "Education"
     url: /#education
 
+  - title: "Academic Visits"
+    url: /#academic-visits
+
   - title: "Internship"
     url: /#internship
 
