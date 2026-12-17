@@ -31,8 +31,13 @@ Hello! I am a final-year Master's student at [Jianghan University](https://www.j
 
 <h1 id="internship">💻 Internship</h1>
 
-* **HiThink Research**, Research Intern, 2025.10 - 2026.05
-  * Multimodal Document Image Editing & Financial Factual Hallucination Detection & GUI Agent
+<div class="internship-entry">
+  <img src="{{ '/images/hithink.webp' | relative_url }}" alt="同花顺" width="350" height="360">
+  <div>
+    <p><strong>HiThink Research</strong>, Research Intern, 2025.10 - 2026.05</p>
+    <p>Multimodal Document Image Editing &amp; Financial Factual Hallucination Detection &amp; GUI Agent</p>
+  </div>
+</div>
 
 <h1 id="publications">📝 Publications</h1>
 

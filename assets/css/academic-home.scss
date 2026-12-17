@@ -36,6 +36,14 @@ body { padding: 0 0 3rem; }
 .sidebar .author__bio { font-size: 0.85em; line-height: 1.6; }
 .icon-pad-right { margin-right: 0.5em; }
 .education-degree { color: #da8500; }
+.internship-entry { display: flex; align-items: center; gap: 1em; }
+.internship-entry img { flex: none; width: 64px; height: auto; }
+.internship-entry p { margin: 0; }
+.internship-entry p + p { margin-top: 0.3em; }
+@media (max-width: 600px) {
+  .internship-entry { align-items: flex-start; gap: 0.75em; }
+  .internship-entry img { width: 44px; }
+}
 .publication-entry { margin: 1.3em 0 1.7em; }
 .publication-entry h2 { font-size: 1.05em; line-height: 1.45; margin: 0 0 0.4em; }
 .publication-entry p { line-height: 1.6; margin: 0; }
