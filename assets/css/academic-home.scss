@@ -36,6 +36,8 @@ body { padding: 0 0 3rem; }
 .sidebar .author__bio { font-size: 0.85em; line-height: 1.6; }
 .icon-pad-right { margin-right: 0.5em; }
 .education-degree { color: #da8500; }
+.education-dates { white-space: nowrap; }
+.internship-entry + .internship-entry { margin-top: 1.2em; }
 .internship-entry { display: flex; align-items: center; gap: 1em; }
 .internship-entry img { flex: none; width: 48px; height: auto; }
 .internship-entry p { margin: 0; }

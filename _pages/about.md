@@ -23,11 +23,21 @@ Hello! I am a final-year Master's student at [Jianghan University](https://www.j
 
 <h1 id="education">🎓 Education</h1>
 
-<p><strong class="education-degree">Master</strong><br>
-<strong>Jianghan University</strong> | Computer Technology | 2024.09-2027.06</p>
+<div class="internship-entry">
+  <img src="{{ '/images/jhun.jpg' | relative_url }}" alt="" width="48" height="48">
+  <div>
+    <p><strong>Jianghan University</strong> | <strong class="education-degree">Master</strong></p>
+    <p>Computer Technology | <span class="education-dates">2024.09 - 2027.06</span></p>
+  </div>
+</div>
 
-<p><strong class="education-degree">Bachelor</strong><br>
-<strong>Jianghan University</strong> | Electronic Information Engineering | 2020.09-2024.06</p>
+<div class="internship-entry">
+  <img src="{{ '/images/jhun.jpg' | relative_url }}" alt="" width="48" height="48">
+  <div>
+    <p><strong>Jianghan University</strong> | <strong class="education-degree">Bachelor</strong></p>
+    <p>Electronic Information Engineering | <span class="education-dates">2020.09 - 2024.06</span></p>
+  </div>
+</div>
 
 <h1 id="academic-visits">🔬 Academic Visits</h1>
 
