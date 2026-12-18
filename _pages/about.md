@@ -11,7 +11,7 @@ redirect_from:
 
 <h1 id="about">👋 About Me</h1>
 
-Hello! I am a final-year Master's student at [Jianghan University](https://www.jhun.edu.cn/) (JHUN) and a long-term visiting student at [Southern University of Science and Technology](https://www.sustech.edu.cn/) (SUSTech), under the guidance of [Prof. Guanhua Chen](https://ghchen.me/) and [Prof. Yun Chen](https://yunc.me/). Previously, I interned at [HiThink Research](https://www.10jqka.com.cn/).
+Hello! I am a final-year Master's student at [Jianghan University](https://www.jhun.edu.cn/) (JHUN) and a long-term visiting student at [Southern University of Science and Technology](https://www.sustech.edu.cn/) (SUSTech), under the guidance of [Prof. Guanhua Chen](https://ghchen.me/) and [Prof. Yun Chen](https://yunc.me/). Previously, I interned at [HiThink Research](https://www.10jqka.com.cn/) and [MEIZU](https://www.meizu.com/index.html).
 
 My research interests lie in **LLM agents**, **multimodal understanding and generation**, and **natural language processing**. I am currently focusing on **recursive self-improvement** and **automated algorithm discovery**.
 
@@ -64,8 +64,8 @@ My research interests lie in **LLM agents**, **multimodal understanding and gene
 <div class="internship-entry">
   <img src="{{ '/images/meizu.png' | relative_url }}" alt="" width="48" height="15">
   <div>
-    <p><strong><a href="https://www.meizu.com/index.html">MEIZU</a></strong>, Algorithm Intern, 2025.09 - 2025.10</p>
-    <p>Reinforcement Fine-Tuning (RFT) for Mobile GUI Agents</p>
+    <p><strong>MEIZU</strong>, Algorithm Intern, 2025.09 - 2025.10</p>
+    <p>RFT for Mobile GUI Agents</p>
   </div>
 </div>
 
