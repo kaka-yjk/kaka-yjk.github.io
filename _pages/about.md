@@ -57,7 +57,15 @@ My research interests lie in **LLM agents**, **multimodal understanding and gene
   <img src="{{ '/images/hithink.webp' | relative_url }}" alt="同花顺" width="48" height="49">
   <div>
     <p><strong>HiThink Research</strong>, Research Intern, 2025.10 - 2026.05</p>
-    <p>Multimodal Document Image Editing &amp; Financial Factual Hallucination Detection &amp; GUI Agent</p>
+    <p>Multimodal Document Image Editing &amp; Financial Factual Hallucination Detection</p>
+  </div>
+</div>
+
+<div class="internship-entry">
+  <img src="{{ '/images/meizu.png' | relative_url }}" alt="" width="48" height="15">
+  <div>
+    <p><strong><a href="https://www.meizu.com/index.html">MEIZU</a></strong>, Algorithm Intern, 2025.09 - 2025.10</p>
+    <p>Reinforcement Fine-Tuning (RFT) for Mobile GUI Agents</p>
   </div>
 </div>
 
