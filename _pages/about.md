@@ -71,9 +71,13 @@ My research interests lie in **LLM agents**, **multimodal understanding and gene
 
 <h1 id="publications">📝 Publications</h1>
 
+<small><sup>&#42;</sup> Co-first authors</small>
+
 {% include academic-papers.html papers=site.publications %}
 
 <h1 id="preprints">📄 Preprints and Working Papers</h1>
+
+<small><sup>&#42;</sup> Co-first authors &nbsp; · &nbsp; <sup>✉</sup> Corresponding author</small>
 
 {% include academic-papers.html papers=site.preprints %}
 

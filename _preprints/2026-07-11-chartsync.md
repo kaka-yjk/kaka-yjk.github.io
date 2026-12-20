@@ -7,6 +7,6 @@ resources:
   Dataset: https://huggingface.co/datasets/JiakangYu/ChartSync
 date: 2026-07-11
 sort_key: "2-2026-07-11"
-authors: '**Jiakang Yu**, Yixuan Chai, Tianci Wang, Rihui Jin, Guangkai Xu, Hongtao Deng, Xun Zhu, Wang Gao, Xinrun Guo, Haipang Wu.'
+authors: '**Jiakang Yu**<sup>&#42;</sup>, Yixuan Chai<sup>&#42;</sup>, Tianci Wang, Rihui Jin, Guangkai Xu, Hongtao Deng, Xun Zhu, Wang Gao, Xinrun Guo, Haipang Wu.'
 venue_label: 'arXiv preprint, 2026. Under review.'
 ---
