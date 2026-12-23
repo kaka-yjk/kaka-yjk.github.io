@@ -1,8 +1,6 @@
 ---
 permalink: /
 layout: academic-home
-title: ""
-excerpt: "About me"
 author_profile: true
 redirect_from: 
   - /about/
@@ -11,7 +9,7 @@ redirect_from:
 
 <h1 id="about">👋 About Me</h1>
 
-Hello! I am a final-year Master's student at [Jianghan University](https://www.jhun.edu.cn/) (JHUN) and a long-term visiting student at [Southern University of Science and Technology](https://www.sustech.edu.cn/) (SUSTech), under the guidance of [Prof. Guanhua Chen](https://ghchen.me/) and [Prof. Yun Chen](https://yunc.me/). Previously, I interned at [HiThink Research](https://www.10jqka.com.cn/) and [MEIZU](https://www.meizu.com/index.html).
+Hello! I am **Jiakang Yu (余家康)**, a final-year Master's student at [Jianghan University](https://www.jhun.edu.cn/) (JHUN) and a long-term visiting student at [Southern University of Science and Technology](https://www.sustech.edu.cn/) (SUSTech), under the guidance of [Prof. Guanhua Chen](https://ghchen.me/) and [Prof. Yun Chen](https://yunc.me/). Previously, I interned at [HiThink Research](https://www.10jqka.com.cn/) and [MEIZU](https://www.meizu.com/index.html).
 
 My research interests lie in **LLM agents**, **multimodal understanding and generation**, and **natural language processing**. I am currently focusing on **recursive self-improvement** and **automated algorithm discovery**.
 

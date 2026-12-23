@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Jiakang Yu Homepage"
+title                    : "Jiakang Yu (余家康) - Academic Homepage"
 title_separator          : "-"
 name                     : &name "Jiakang Yu"
-description              : &description "Jiakang Yu's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Jiakang Yu (余家康), Master's student at Jianghan University (江汉大学) and visiting student at SUSTech (南方科技大学)."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : "https://kaka-yjk.github.io"
 baseurl                  : ""
 repository               : "kaka-yjk/kaka-yjk.github.io"
