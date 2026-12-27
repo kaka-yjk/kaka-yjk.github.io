@@ -5,5 +5,5 @@ link: https://arxiv.org/abs/2612.15249
 date: 2026-12-09
 sort_key: "3-2026-12-09"
 authors: '**Jiakang Yu**, Yun Chen, Jian Yang, Pinyan Lu, Guanhua Chen.'
-venue_label: 'arXiv preprint, 2026.'
+venue_label: 'arXiv preprint, 2026. Under review.'
 ---

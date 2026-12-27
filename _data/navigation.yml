@@ -2,11 +2,11 @@ main:
   - title: "About"
     url: /#about
 
-  - title: "Education"
-    url: /#education
-
   - title: "Academic Visits"
     url: /#academic-visits
+
+  - title: "Education"
+    url: /#education
 
   - title: "Internship"
     url: /#internship

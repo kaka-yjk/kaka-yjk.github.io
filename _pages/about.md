@@ -21,6 +21,16 @@ My research interests lie in **LLM agents**, **multimodal understanding and gene
 * 🎉 [2026/04]: Two papers are accepted by **ICMR 2026 (CCF-B)**. [[CodeMNER]](https://doi.org/10.1145/3805622.3810770) [[TIHD]](https://doi.org/10.1145/3805622.3810673)
 * 🎉 [2025/08]: One paper is accepted by **PRICAI 2025 (CCF-C)**. [[AMCCL]](https://doi.org/10.1007/978-981-95-7081-2_34)
 
+<h1 id="academic-visits">🔬 Academic Visits</h1>
+
+<div class="internship-entry">
+  <img src="{{ '/images/sustech.svg' | relative_url }}" alt="SUSTech" width="48" height="48">
+  <div>
+    <p><strong>Southern University of Science and Technology</strong>, Visiting Student, 2026.10 - Present</p>
+    <p>Recursive Self-Improvement of Agent Harnesses &amp; Automated Algorithm Discovery</p>
+  </div>
+</div>
+
 <h1 id="education">🎓 Education</h1>
 
 <div class="internship-entry">
@@ -36,16 +46,6 @@ My research interests lie in **LLM agents**, **multimodal understanding and gene
   <div>
     <p><strong>Jianghan University</strong> | <strong class="education-degree">Bachelor</strong></p>
     <p>Electronic Information Engineering | <span class="education-dates">2020.09 - 2024.06</span></p>
-  </div>
-</div>
-
-<h1 id="academic-visits">🔬 Academic Visits</h1>
-
-<div class="internship-entry">
-  <img src="{{ '/images/sustech.svg' | relative_url }}" alt="SUSTech" width="48" height="48">
-  <div>
-    <p><strong>Southern University of Science and Technology</strong>, Visiting Student, 2026.10 - Present</p>
-    <p>Recursive Self-Improvement of Agent Harnesses &amp; Automated Algorithm Discovery</p>
   </div>
 </div>
 
