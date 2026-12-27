@@ -27,7 +27,7 @@ My research interests lie in **LLM agents**, **multimodal understanding and gene
   <img src="{{ '/images/jhun.jpg' | relative_url }}" alt="" width="48" height="48">
   <div>
     <p><strong>Jianghan University</strong> | <strong class="education-degree">Master</strong></p>
-    <p>Computer Technology | <span class="education-dates">2024.09 - Present</span> (expected graduation: June 2027)</p>
+    <p>Computer Technology | <span class="education-dates">2024.09 - Present</span> (expected graduation: 2027.06)</p>
   </div>
 </div>
 
