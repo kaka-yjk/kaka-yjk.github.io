@@ -48,6 +48,15 @@ body { padding: 0 0 3rem; }
 }
 .publication-entry { margin: 1.3em 0 1.7em; }
 .publication-entry h2 { font-size: 1.05em; line-height: 1.45; margin: 0 0 0.4em; }
+.news-affiliation {
+  display: inline-block;
+  padding: 0.15em 0.75em;
+  border-radius: 1em;
+  background: #edf3fa;
+  color: #315681;
+  font-size: 0.8em;
+  vertical-align: middle;
+}
 .paper-ranking {
   display: inline-block;
   max-width: 100%;

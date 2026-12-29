@@ -17,7 +17,7 @@ My research interests lie in **LLM agents**, **multimodal understanding and gene
 
 * 📄 [2026/12]: One **arXiv preprint** has been released. [[HarnessWorld]](https://arxiv.org/abs/2612.15249)
 * 🏅 [2026/10]: Awarded the **Graduate National Scholarship**.
-* 📄 [2026/07]: One **arXiv preprint** has been released. [[ChartSync]](https://arxiv.org/abs/2607.10301)
+* 📄 [2026/07]: One **arXiv preprint** has been released. [[ChartSync]](https://arxiv.org/abs/2607.10301) <span class="news-affiliation">Work done at HiThink Research</span>
 * 🎉 [2026/04]: Two papers are accepted by **ICMR 2026 (CCF-B)**. [[CodeMNER]](https://doi.org/10.1145/3805622.3810770) [[TIHD]](https://doi.org/10.1145/3805622.3810673)
 * 🎉 [2025/08]: One paper is accepted by **PRICAI 2025 (CCF-C)**. [[AMCCL]](https://doi.org/10.1007/978-981-95-7081-2_34)
 
@@ -77,7 +77,7 @@ My research interests lie in **LLM agents**, **multimodal understanding and gene
 
 <h1 id="awards">🏅 Honors and Awards</h1>
 
-* <span style="color: #d44848;">Graduate National Scholarship (Top 3%), 2026</span>
+* <strong style="color: #d44848;">Graduate National Scholarship (Top 3%), 2026</strong>
 * First-Class Academic Scholarship (Top 10%), 2024 & 2026
 * Hubei Provincial Second Prize, Blue Bridge Cup National College Students' Software and Information Technology Contest, 2023
 * Hubei Provincial Second Prize, National Undergraduate Engineering Training Integration Ability Competition, 2021
