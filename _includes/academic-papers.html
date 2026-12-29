@@ -1,7 +1,15 @@
 {% assign papers = include.papers | sort: 'sort_key' | reverse %}
 {% for paper in papers %}
 <article class="publication-entry">
-  <h2>{% if paper.link %}<a href="{{ paper.link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h2>
+  <h2>
+    {% if paper.link %}<a href="{{ paper.link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}
+    {% if paper.alphaxiv_rank %}
+      <span class="paper-ranking" title="Ranked by total alphaXiv reads among papers first published in the same month.">
+        <i class="fas fa-trophy" aria-hidden="true"></i>
+        {{ paper.alphaxiv_rank }} <span>by alphaXiv</span>
+      </span>
+    {% endif %}
+  </h2>
   {% if paper.authors %}<p>{{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
   <p>
     <span class="publication-venue">{{ paper.venue_label | replace: 'CCF B', 'CCF-B' | replace: 'CCF C', 'CCF-C' }}</span>
